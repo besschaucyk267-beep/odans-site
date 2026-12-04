@@ -1,0 +1,39 @@
+{
+  "currency": "hkd",
+  "logo": "https://static.wixstatic.com/media/ad949b_fd01a4334c91443d934fd92d98a0e142~mv2.png/v1/fill/w_348,h_348,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ODANS_TRANSPARENT.png",
+  "studios": [
+    { "id": "X", "name": "Studio X", "sqft": 1250, "location": "4/F, Kin Tak Fung Commercial Building",
+      "photo": "https://static.wixstatic.com/media/ad949b_341d285830824f68ba7c806220e60b00~mv2.jpg/v1/fill/w_980,h_1320,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ad949b_341d285830824f68ba7c806220e60b00~mv2.jpg" },
+    { "id": "A", "name": "Studio A", "sqft": 750, "location": "Unit 1602-1603, 16/F",
+      "photo": "https://static.wixstatic.com/media/ad949b_e108033ce2f34b3dba7a0325e268030a~mv2.jpeg/v1/fill/w_980,h_1008,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ad949b_e108033ce2f34b3dba7a0325e268030a~mv2.jpeg" },
+    { "id": "B", "name": "Studio B", "sqft": 480, "location": "Unit 1602-1603, 16/F",
+      "photo": "https://static.wixstatic.com/media/ad949b_99d1306f300b479aaf47a43ce6ab7bde~mv2.jpeg/v1/fill/w_891,h_1200,al_c,q_85,enc_avif,quality_auto/ad949b_99d1306f300b479aaf47a43ce6ab7bde~mv2.jpeg" }
+  ],
+  "rates": {
+    "X": { "peak": { "60": 500, "90": 750 }, "offpeak": { "60": 450, "90": 675 } },
+    "A": { "peak": { "60": 420, "90": 630 }, "offpeak": { "60": 380, "90": 570 } },
+    "B": { "peak": { "60": 280, "90": 420 }, "offpeak": { "60": 250, "90": 375 } }
+  },
+  "hours": {
+    "open": "06:00",
+    "close": "24:00",
+    "peakText": "Monday to Friday (5 p.m. – 12 a.m.) and Saturday & Sunday (10 a.m. – 6 p.m.)",
+    "offpeakText": "Monday to Friday (6 a.m. – 5 p.m.) and Saturday & Sunday (6 a.m. – 10 a.m. and 6 p.m. – 12 a.m.)",
+    "bookingCutoffHours": 9
+  },
+  "packages": {
+    "intro": "Why not buy a package if you are a frequent user? Booking fee for Studio A can go as low as HK$280 an hour and HK$200 for Studio B!",
+    "tiers": [
+      { "hours": "5 / 6 hours",   "discount": "5%",  "validity": "2 months" },
+      { "hours": "9 / 10 hours",  "discount": "10%", "validity": "3 months" },
+      { "hours": "18 / 20 hours", "discount": "15%", "validity": "5 months" },
+      { "hours": "27 / 30 hours", "discount": "20%", "validity": "8 months" }
+    ],
+    "rules": [
+      "All packages are for a specific session length (1 hour or 1.5 hours) and time period (peak or non-peak) only.",
+      "If you purchase a peak hour package, you can also use it for non-peak bookings.",
+      "All packages expire on the expiry date; unused credit is not refunded.",
+      "Online booking closes 9 hours in advance. For urgent bookings, WhatsApp us at 9226 1059."
+    ]
+  }
+}

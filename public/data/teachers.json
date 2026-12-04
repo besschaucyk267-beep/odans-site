@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Teacher Name",
+    "styles": ["K-Pop", "Hip Hop"],
+    "photo": "",
+    "bio": "Placeholder bio. Two or three sentences about experience, training background and teaching style.",
+    "instagram": "https://www.instagram.com/"
+  },
+  {
+    "name": "Teacher Name",
+    "styles": ["Jazz", "Contemporary"],
+    "photo": "",
+    "bio": "Placeholder bio. Two or three sentences about experience, training background and teaching style.",
+    "instagram": "https://www.instagram.com/"
+  },
+  {
+    "name": "Teacher Name",
+    "styles": ["Yoga", "Pilates"],
+    "photo": "",
+    "bio": "Placeholder bio. Two or three sentences about experience, training background and teaching style.",
+    "instagram": "https://www.instagram.com/"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "odans-site",
+  "private": true,
+  "version": "0.1.0",
+  "description": "ODANS Studio website: static pages, plus Stripe Checkout functions",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

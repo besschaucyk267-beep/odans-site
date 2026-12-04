@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book Online | ODANS Studio — Causeway Bay</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+
+  <section class="section">
+    <div class="container">
+      <h1 class="center" data-i18n="book.pricing"></h1>
+      <div id="pricing"></div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="packages">
+    <div class="container">
+      <h2 data-i18n="book.packages"></h2>
+      <div id="packages-inner"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 data-i18n="book.services"></h2>
+      <div class="tabs" id="service-tabs"></div>
+      <div class="grid" id="services"></div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="booking">
+    <div class="container">
+      <h2 data-i18n="book.form"></h2>
+      <p class="notice">Skeleton: time-slot availability is not checked yet (see PLAN.md).</p>
+      <form class="form" id="booking-form" style="margin-top:24px">
+        <label>Studio <select name="studio" required></select></label>
+        <label>Length <select name="duration"><option value="60">1 hour</option><option value="90">1.5 hours</option></select></label>
+        <div class="row">
+          <label>Date <input type="date" name="date" required></label>
+          <label>Start time <select name="time" required></select></label>
+        </div>
+        <div class="row">
+          <label>Name <input name="name" autocomplete="name" required></label>
+          <label>Email <input type="email" name="email" autocomplete="email" required></label>
+        </div>
+        <div class="summary" id="booking-summary"></div>
+        <button class="btn" type="submit">Continue to secure payment</button>
+        <p class="meta">Payments are processed by Stripe. Visa / Mastercard, charged in HKD. Paid bookings are non-refundable; see <a href="/terms#payment">Booking &amp; Payment</a>.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script src="/js/main.js"></script>
+</body>
+</html>

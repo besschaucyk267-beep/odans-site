@@ -1,0 +1,18 @@
+{
+  "month": "December 2026",
+  "monthlyPerks": [
+    { "title": "Placeholder perk", "detail": "e.g. 2 free off-peak hours in Studio B for all members this month." },
+    { "title": "Placeholder perk", "detail": "e.g. Members-only early access to holiday time slots." },
+    { "title": "Placeholder perk", "detail": "e.g. 10% off private event bookings." }
+  ],
+  "promo": {
+    "title": "Get a HK$100 coupon",
+    "steps": ["Follow ODANS on Facebook & Instagram", "Leave us a review on Facebook", "Share a post to your IG story or Facebook feed", "Screenshot all three and WhatsApp us"],
+    "note": "Offer cannot be used in conjunction with other offers."
+  },
+  "plans": [
+    { "id": "basic",   "name": "Mover",      "priceLabel": "HK$— / month", "features": ["Placeholder: X off-peak hours / month", "Member rate on extra hours"] },
+    { "id": "regular", "name": "Regular",    "priceLabel": "HK$— / month", "features": ["Placeholder: X hours / month (peak or off-peak)", "Priority booking", "Monthly perks"], "featured": true },
+    { "id": "pro",     "name": "Studio Pro", "priceLabel": "HK$— / month", "features": ["Placeholder: for teachers running regular classes", "Fixed weekly slot", "All monthly perks"] }
+  ]
+}

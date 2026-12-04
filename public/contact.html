@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | ODANS Studio — Causeway Bay</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+
+  <section class="section">
+    <div class="container grid" style="align-items:start">
+      <div>
+        <h1 data-i18n="contact.title"></h1>
+        <p class="lead" data-i18n="contact.lead"></p>
+        <p>Unit 1602-1603, Kin Tak Fung Commercial Building,<br>467–473 Hennessy Road, Causeway Bay, HK</p>
+        <p><a href="mailto:odanshk@gmail.com">odanshk@gmail.com</a><br>
+           <a href="https://wa.me/85292490341" target="_blank" rel="noopener">+852 9249 0341</a> (WhatsApp)</p>
+      </div>
+      <form class="form" id="contact-form">
+        <label>Name <input name="name" autocomplete="name" required></label>
+        <label>Email <input type="email" name="email" autocomplete="email" required></label>
+        <label>Subject <input name="subject"></label>
+        <label>Message <textarea name="message" required></textarea></label>
+        <button class="btn" type="submit">Submit</button>
+        <p class="notice" id="contact-msg" hidden></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Visit us: zoomable Google Map, like the original homepage -->
+  <section class="visit">
+    <div class="info">
+      <h2 data-i18n="visit.title"></h2>
+      <p><strong>Studio A &amp; B</strong><br>Unit 1602-1603, 16/F</p>
+      <p><strong>Studio X</strong><br>4/F</p>
+      <p>Kin Tak Fung Commercial Building<br>467–473 Hennessy Road, Causeway Bay, Hong Kong</p>
+      <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Kin+Tak+Fung+Commercial+Building,+467-473+Hennessy+Road,+Causeway+Bay,+Hong+Kong" target="_blank" rel="noopener" data-i18n="visit.directions"></a></p>
+    </div>
+    <iframe title="Map to ODANS Studio" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://www.google.com/maps?q=Kin+Tak+Fung+Commercial+Building,+467-473+Hennessy+Road,+Causeway+Bay,+Hong+Kong&amp;z=16&amp;output=embed"></iframe>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script src="/js/main.js"></script>
+</body>
+</html>
